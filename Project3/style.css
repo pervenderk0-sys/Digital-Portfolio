@@ -1,0 +1,42 @@
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    color: #2c3e50;
+    background-color: #fafafa;
+}
+
+header {
+    background-color: #1a252f;
+    color: #ffffff;
+}
+
+nav a {
+    color: #3498db;
+    font-size: 18px;
+}
+
+h2 {
+    color: #2c3e50;
+    font-size: 24px;
+}
+
+table {
+    background-color: #ffffff;
+}
+
+th {
+    background-color: #34495e;
+    color: #ffffff;
+}
+
+#my-name {
+    font-size: 36px;
+    color: #ecf0f1;
+    background-color: #2c3e50;
+}
+
+.skill-list {
+    font-size: 18px;
+    color: #27ae60;
+    background-color: #e8f8f5;
+}
